@@ -11,6 +11,8 @@
   - added TX_NEW (FY17 + FY18 targets)
   - moved coverage rate, coverage of net new, and TX_NET_NEW back behind TX_RET calculations
   - add in eligible cohort (=TX_NEW FY18), FY19 TX_RET_D, FY19 TX_RET 
+- HTS
+  - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
 
 
 ### Assumptions tab
@@ -25,4 +27,6 @@
   - added column for TB_PREV denominator and default coverage
 - TX
   - add TX_RET yield columns (previously newly enrolled rate)
-  - replaced newly enrolled rate with 95% per IZ to align with 95-95-95  	
+  - replaced newly enrolled rate with 95% per IZ to align with 95-95-95  
+-HTS	
+  - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
