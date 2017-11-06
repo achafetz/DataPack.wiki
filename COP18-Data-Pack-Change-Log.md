@@ -1,18 +1,22 @@
 ### Target Calculations tab
 - OVC
   - added in 4 Program Status Targets from FY18 (Graduated, Transferred, Exited, Active); removed assumptions
-  - added assumption of growth (total numerator, <18) from last year's target
+  - added assumption of growth (total numerator) from last year's target
+  - added share of <18 expected of total numerator [needed in DP rather than disagg tool because ovc_hivstat created off of it]
   - added assumption of % to each of the FY19 targets as a share of total (in assumptions tab)
   - added DREAMS targets for FY18 and FY19 (Economic Strengthening, Education Support, Other Service Area, Parenting/Caregiver programs, Social Protection)
--
+- TB
+  - TB_PREV - added 3 column, TB_PREV denom (from indicator table), default coverage, and total numerator
 
 
 ### Assumptions tab
 - OVC
    - removed total/<18 assumptions around exited/entered
-   - added 2 columns for growth from FY18 targets
+   - added column for growth from FY18 targets
+   - added column for share of <18 (based on results)
    - added 3 columns for FY19 program status share of total 
    - added 5 columns for FY19 share of each service delivery for DREAMS - share of FY18 OVC_SERV target
    - added column for OVC_HIVSTAT - % of OVC_SERV <18 (default = 100%)
-
+- TB
+  - added column for TB_PREV denominator and default coverage
 	
