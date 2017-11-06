@@ -7,6 +7,10 @@
   - added DREAMS targets for FY18 and FY19 (Economic Strengthening, Education Support, Other Service Area, Parenting/Caregiver programs, Social Protection)
 - TB
   - TB_PREV - added 3 column, TB_PREV denom (from indicator table), default coverage, and total numerator
+- TX
+  - added TX_NEW (FY17 + FY18 targets)
+  - moved coverage rate, coverage of net new, and TX_NET_NEW back behind TX_RET calculations
+  - add in eligible cohort (=TX_NEW FY18), FY19 TX_RET_D, FY19 TX_RET 
 
 
 ### Assumptions tab
@@ -19,4 +23,6 @@
    - added column for OVC_HIVSTAT - % of OVC_SERV <18 (default = 100%)
 - TB
   - added column for TB_PREV denominator and default coverage
-	
+- TX
+  - add TX_RET yield columns (previously newly enrolled rate)
+  - replaced newly enrolled rate with 95% per IZ to align with 95-95-95  	
