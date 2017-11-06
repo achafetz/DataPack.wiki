@@ -28,5 +28,5 @@
 - TX
   - add TX_RET yield columns (previously newly enrolled rate)
   - replaced newly enrolled rate with 95% per IZ to align with 95-95-95  
--HTS	
+- HTS	
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
