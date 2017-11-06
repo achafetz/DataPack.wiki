@@ -13,6 +13,8 @@
   - add in eligible cohort (=TX_NEW FY18), FY19 TX_RET_D, FY19 TX_RET 
 - HTS
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
+- Prevention
+  - added in GEND_GBV and PreP FY17 results, FY18 targets, expected change, and FY19 targets
 
 
 ### Assumptions tab
@@ -30,3 +32,5 @@
   - replaced newly enrolled rate with 95% per IZ to align with 95-95-95  
 - HTS	
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
+- Prevention
+  -added in 2 columns GEND_GBV & PrEP new change
