@@ -41,3 +41,7 @@
 ### SNU Targets (formerly SNU Targets for EA)
 - renamed tab
 - included all targets created in data pack
+
+### HTS Target Calculation
+- remove summary categories for EA needed - PITC, CBTC, VTC, Other Peds, and Total EA HTS
+- change headings to community and facility and update modalities
