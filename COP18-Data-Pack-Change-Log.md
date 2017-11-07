@@ -16,7 +16,7 @@
   - added FY17 results, FY18 Target, growth/loss, and FY19 HTS total KP target
 - Prevention
   - added in GEND_GBV and PreP FY17 results, FY18 targets, expected change, and FY19 targets
-
+  - added in all KP_PREV disaggs
 
 ### Assumptions tab
 - OVC
@@ -35,7 +35,8 @@
   - added column for growth from FY17 total results
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
 - Prevention
-  -added in 2 columns GEND_GBV & PrEP new change
+  - added in 2 columns GEND_GBV & PrEP new change
+  - added in all KP_PREV disaggs
 
 ### SNU Targets (formerly SNU Targets for EA)
 - renamed tab
