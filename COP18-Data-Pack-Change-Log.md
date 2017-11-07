@@ -36,3 +36,7 @@
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
 - Prevention
   -added in 2 columns GEND_GBV & PrEP new change
+
+### SNU Targets (formerly SNU Targets for EA)
+- renamed tab
+- included all targets created in data pack
