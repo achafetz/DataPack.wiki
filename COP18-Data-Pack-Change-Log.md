@@ -45,3 +45,7 @@
 ### HTS Target Calculation
 - remove summary categories for EA needed - PITC, CBTC, VTC, Other Peds, and Total EA HTS
 - change headings to community and facility and update modalities
+
+### Allocation by SNUxIM (formerly Allocation by IM)
+
+### IM Summary (formerly PBAC IM Targets)
