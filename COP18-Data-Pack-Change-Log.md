@@ -10,13 +10,15 @@
 - TX
   - added TX_NEW (FY17 + FY18 targets)
   - moved coverage rate, coverage of net new, and TX_NET_NEW back behind TX_RET calculations
-  - add in eligible cohort (=TX_NEW FY18), FY19 TX_RET_D, FY19 TX_RET 
+  - add in eligible cohort for TX_RET (=TX_NEW FY18), FY19 TX_RET_D, FY19 TX_RET
 - HTS
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
   - added FY17 results, FY18 Target, growth/loss, and FY19 HTS total KP target
 - Prevention
   - added in GEND_GBV and PreP FY17 results, FY18 targets, expected change, and FY19 targets
   - added in all KP_PREV disaggs
+- TX_PVLS
+  - added new section including % eligible of TX_NEW, total patients eligible, % access, and TX_PVLS_D target 
 
 ### Assumptions tab
 - OVC
@@ -37,7 +39,8 @@
 - Prevention
   - added in 2 columns GEND_GBV & PrEP new change
   - added in all KP_PREV disaggs
-
+- TX_PVLS
+  - added new section including % eligible of TX_NEW and % access
 ### SNU Targets (formerly SNU Targets for EA)
 - renamed tab
 - included all targets created in data pack
