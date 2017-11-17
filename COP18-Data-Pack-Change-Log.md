@@ -49,6 +49,7 @@
 - remove summary categories for EA needed - PITC, CBTC, VTC, Other Peds, and Total EA HTS
 - change headings to community and facility and update modalities
 - all modalities included
+- added in positive targets for adults and peds hidden at end, used for SNU target calculations
 
 ### Allocation by SNUxIM (formerly Allocation by IM)
 - added in all indicators countries are targeting for
