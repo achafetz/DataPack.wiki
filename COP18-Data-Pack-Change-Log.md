@@ -11,6 +11,8 @@
   - added TX_NEW (FY17 + FY18 targets)
   - moved coverage rate, coverage of net new, and TX_NET_NEW back behind TX_RET calculations
   - add in eligible cohort for TX_RET (=TX_NEW FY18), FY19 TX_RET_D, FY19 TX_RET
+- PMTCT
+  - added in a column to calculate newly identified negative [FY19 Target PMTCT_STAT_POS Disagg Number of newly identified HIV-negative pregnant women]
 - HTS
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
   - added FY17 results, FY18 Target, growth/loss, and FY19 HTS total KP target
