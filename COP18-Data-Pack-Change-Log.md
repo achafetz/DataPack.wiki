@@ -13,6 +13,10 @@
   - add in eligible cohort for TX_RET (=TX_NEW FY18), FY19 TX_RET_D, FY19 TX_RET
 - PMTCT
   - added in a column to calculate newly identified negative [FY19 Target PMTCT_STAT_POS Disagg Number of newly identified HIV-negative pregnant women]
+  - Changed FY19 PMTCT_STAT Denom to be an increase from FY17 (rather than FY18 Target - more realistic)
+- EID
+  - add in proportion for <2mo
+  - add in two columns for disagg targets, 0-2mo & 2-12mo
 - HTS
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
   - added FY17 results, FY18 Target, growth/loss, and FY19 HTS total KP target
@@ -35,6 +39,8 @@
 - TX
   - add TX_RET yield columns (previously newly enrolled rate)
   - replaced newly enrolled rate with 95% per IZ to align with 95-95-95  
+- EID
+  - add in proportion under 2mo
 - HTS	
   - added column for growth from FY17 total results
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
