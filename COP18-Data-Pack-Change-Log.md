@@ -17,6 +17,10 @@
 - EID
   - add in proportion for <2mo
   - add in two columns for disagg targets, 0-2mo & 2-12mo
+- VMMC
+  - whole section moved forward as it now feeds into the HTS entry points
+- Entry Points
+  - included TB and VMMC on TX to remove from modality calculations
 - HTS
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
   - added FY17 results, FY18 Target, growth/loss, and FY19 HTS total KP target
@@ -41,6 +45,10 @@
   - replaced newly enrolled rate with 95% per IZ to align with 95-95-95  
 - EID
   - add in proportion under 2mo
+- VMMC
+  - moved section forward
+- Entry Points
+  - included two columns for calculating VMMC on Treatment for HTS total calculation 
 - HTS	
   - added column for growth from FY17 total results
   - added HTS_SELF column to pull from assumptions table, like with prevention indicator (should be calculated outside data pack)
