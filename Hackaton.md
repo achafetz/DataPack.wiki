@@ -1,0 +1,20 @@
+![hackaton](https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F37204292%2F160311289377%2F1%2Foriginal.jpg?w=1000&rect=52%2C0%2C1610%2C805&s=334ecf41e9082d9798bb143e603aa123)
+
+We're hosting a Data Pack Hackathon **Tuesday, December 18** in a conference room at OGAC TBD. 
+
+The Data Pack is slated to be circulated to country teams Wednesday, January 10 and we need to ensure we're sending out a quality product with limited bugs and errors. We'll spend the hackathon reviewing the data pack structure and, in small teams, we will review the various portions of the Data Pack and Disagg Tool, [located here on PEPFAR Sharepoint](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC-HQ%2Ficpi%2FShared%20Documents%2FWORKSTREAMS%2FData%20Pack%2FDevelopment%2FBeta%20Packs&FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&View=%7B94C838B2-E166-4122-B8B4-7BEB9E1BC12B%7D).
+
+What we need to review:
+- validate data pull from fact view, ie cross check indicator table with DATIM/Pano/other fact view pull
+- review distribution on IM distro tab
+- verification on assumption tab values
+- check formulas on all tabs
+- test moving data from IM targets tab to disagg tool
+- review distribution tabs
+- check formulas on all target tabs
+
+We would like to have all participants be available in the conference tool to best facilitate the process. If people have scheduling conflicts, they're free to come and go, but we would love to have you for the entire duration of the hackathon. There will be lots of back and forth conversation in the room as questions and issues arise, so it would be great for people to be present. If you can't make it, you can still review the Data Packs which are available. To best capture the issues and questions that arise, we would encourage you capture these on the [Issues page](https://github.com/achafetz/DataPack/issues). All issues should be tagged with the Hackaton tag & associated help tag.
+You'll need to [create a Github account](https://github.com/) to contribute. 
+
+
+
