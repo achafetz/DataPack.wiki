@@ -2,7 +2,7 @@
 
 [High level overview](https://github.com/achafetz/DataPack/blob/master/Documents/2017.08.04%20Data%20Pack%20Targeting%20v2.pdf) 
 
-[Scripting](https://github.com/achafetz/DataPack/tree/master/Scripts) that creates the Data Pack and Disagg Tool's underlying datasets
+[Scripting](https://github.com/achafetz/DataPack/tree/master/Scripts)
 
 [Issues log](https://github.com/achafetz/DataPack/issues)
 
