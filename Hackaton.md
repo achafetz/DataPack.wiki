@@ -26,6 +26,10 @@ We would like to have all participants be available in the conference tool to be
 To best capture the issues and questions that arise, we would encourage you capture these on the [Issues page](https://github.com/achafetz/DataPack/issues). All issues should be tagged with the Hackaton tag & associated help tag.
 You'll need to [create a Github account](https://github.com/) to contribute. 
 
+![tags](https://user-images.githubusercontent.com/8933069/34118891-3a0e68b6-e3ee-11e7-98e8-ed2e1c718664.png)
+
+
+
 
 
 
