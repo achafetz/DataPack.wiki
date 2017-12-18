@@ -4,3 +4,4 @@ Table of Contents
  - [Scripting](https://github.com/achafetz/DataPack/tree/master/Scripts) that creates the Data Pack and Disagg Tool's underlying datasets
  - [Issues log](https://github.com/achafetz/DataPack/issues)
  - [Change log (adjustments to COP17 Data Pack)](https://github.com/achafetz/DataPack/wiki/COP18-Data-Pack-Change-Log)
+ - [Hackathon](https://github.com/achafetz/DataPack/wiki/Hackaton)
