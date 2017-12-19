@@ -10,4 +10,4 @@
 
 [Change log](https://github.com/achafetz/DataPack/wiki/COP18-Data-Pack-Change-Log)
 
-[Hackathon](https://github.com/achafetz/DataPack/wiki/Hackaton)
+[Hackathon](https://github.com/achafetz/DataPack/wiki/Hackathon)
