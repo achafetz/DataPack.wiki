@@ -12,7 +12,7 @@ We're hosting a Data Pack Hackathon **Tuesday, December 18** in **Shared Confere
 The Data Pack is slated to be circulated to country teams Wednesday, January 10 and we need to ensure we're sending out a quality product with limited bugs and errors. We'll spend the hackathon reviewing the data pack structure and, in small teams, we will review the various portions of the Data Pack and Disagg Tool, [located here on PEPFAR Sharepoint](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC-HQ%2Ficpi%2FShared%20Documents%2FWORKSTREAMS%2FData%20Pack%2FDevelopment%2FBeta%20Packs&FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&View=%7B94C838B2-E166-4122-B8B4-7BEB9E1BC12B%7D).
 
 What we need to review:
-- validate data pull from fact view, ie cross check indicator table with DATIM/Pano/other fact view pull
+- validate [data pull from Fact View](https://github.com/achafetz/DataPack/blob/master/Documents/2017.12.19%20COP18%20Data%20Pack%20Indicators.csv), ie cross check indicator table with DATIM/Pano/other fact view pull
 - review distribution on IM distro tab
 - verification on assumption tab values
 - check formulas on all tabs
@@ -27,6 +27,10 @@ To best capture the issues and questions that arise, we would encourage you capt
 You'll need to [create a Github account](https://github.com/) to contribute. 
 
 ![tags](https://user-images.githubusercontent.com/8933069/34118891-3a0e68b6-e3ee-11e7-98e8-ed2e1c718664.png)
+
+As you go through each section, it check it off from the [#72 issue](https://github.com/achafetz/DataPack/issues/72) so we know it's been reviewed.
+
+![image](https://user-images.githubusercontent.com/8933069/34168757-5d47822a-e4b3-11e7-95c5-3d25c1bdedd4.png)
 
 
 
