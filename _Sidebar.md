@@ -4,6 +4,8 @@
 
 [Scripting](https://github.com/achafetz/DataPack/tree/master/Scripts)
 
+[Indicators](https://github.com/achafetz/DataPack/blob/master/Documents/2017.12.19%20COP18%20Data%20Pack%20Indicators.csv)
+
 [Issues log](https://github.com/achafetz/DataPack/issues)
 
 [Change log](https://github.com/achafetz/DataPack/wiki/COP18-Data-Pack-Change-Log)
