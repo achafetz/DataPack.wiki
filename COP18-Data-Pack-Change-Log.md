@@ -1,11 +1,11 @@
 ## Issues and Fixes to the Data Pack
-updated: Jan 22
+updated: Jan 25
 
 Here is a running list of issues that affect the Data Pack for SI advisors to be aware of:
 
 1. Incorrect calculation for Peds LTFU [Jan 16]
     - Issue: formula references the wrong column in the LTFU calculation
-    - Affected Tab: Target Calulcation
+    - Affected Tab: Target Calculation
     - Fix:
       1. Replace the first CS7 in the formula with CQ7 (in bold) 
          * CW7  =IFERROR(MAX(0,((1-**CQ7**)*CV7)+((1-CS7)*CL7)),0)
@@ -24,6 +24,7 @@ Here is a running list of issues that affect the Data Pack for SI advisors to be
       6. Click OK in each of the two open windows and save the workbook
 3. Failure to remove EID from Adult HTS calculation [Jan 22]
    - Issue: EID should be excluded from the postives needed to identify. This is done for Peds but not for Adult HTS.
+   - Affected Tab: HTS Target Calculation
    - Fix:
       1. Navigate to the HTS Target Calculation tab
       2. Change the formula in **H7** to the one listed below, which removes EID from the total.
@@ -32,6 +33,7 @@ Here is a running list of issues that affect the Data Pack for SI advisors to be
       4. Save the workbook
 4. SNU Priortization Reference [Jan 22]
    - Issue: The reference to SNU prioritization on the HTS calculation tab pulls in SNU1 rather than prioritization.
+   - Affected Tab: HTS Target Calculation
    - Fix: 
       1. Navigate to the HTS Target Calculation tab
       2. Change the formula in **D7** to the one listed below.
@@ -40,6 +42,7 @@ Here is a running list of issues that affect the Data Pack for SI advisors to be
       4. Save the workbook
 5. HTS/HTS_POS Key Indicator Trends Missing components [Jan 22]
    - Issue: The FY19 HTS and HTS_POS targets on the Key Indicator trends tab do not include testing and testing positive from the other entry points.
+   - Affect Tab: Key Ind Trends
    - Fix:
       1. Navigate to the Key Ind Trends tab. 
       2. Replace the formula in cell **I7** with the one below, which includes the additional entry points.
@@ -49,3 +52,24 @@ Here is a running list of issues that affect the Data Pack for SI advisors to be
          * Q7  = IFERROR(INDEX(hts_pos,MATCH(snu_trend,snu_hts,0))**+INDEX(hts_tst_pos_vmmc_fy19,MATCH(snu_trend,snu,0))+INDEX(tb_stat_newpos_fy19,MATCH(snu_trend,snu,0))+INDEX(pmtct_stat_newpos_fy19,MATCH(snu_trend,snu,0))**,"")
       5. Copy the new formula in Q7 down to all rows in that column.
       6. Save the workbook
+6. HTS_TST Pediatric and Malnutrition distribution and yields missing [Jan 25]
+   - Issue: The modalities Pediatric and Malnutrition for HTS_TST have a different age band and disaggregate than the rest of the testing modalities, so the distribution and yield data for these modalities was inadvertently left off.
+   - Affected Tab: HTS Target Calculation
+   - Fix:
+     1. Download the DataPack_HTS_TST_u05_data file
+     2. Find the SNUs for your country & their associated Pediatric and Malnutrition data (Positive and Negative)
+     3. Navigate to the DATIM Indicator tab and find the columns for 
+     4. Paste the data into the correct PSNU rows.
+     5. Save the workbook.
+7. Incorrect SNU Target lookup formulas [Jan 25]
+   - Issue: The SNU target tab has a number of columns that are using the wrong reference in the formulas
+   - Affected Tab: SNU Targets
+   - Fix:
+     1. Navigate to the SNU Targets tab
+     2. For each of the effected columns [FY19 Target TX_TB (Denom.), FY19 Target HTS_TST Key Populations, FY19 Target KP_PREV PWID Male (Denom.), FY19 Target KP_PREV PWID Male], copy the formula from below into the Data Pack cell matching the beginning of the formula line and copy the formula down to the rest of the column.
+        * AH7 = INDEX(tx_tb_D_fy19,MATCH(Tsnulist,snu,0))
+        * CG7 = INDEX(hts_tst_keypop_fy19,MATCH(Tsnulist,snu,0))
+        * DE7 = INDEX(kp_prev_pwid_m_D_fy19,MATCH(Tsnulist,snu,0))
+     3. Save the workbook.
+
+   
