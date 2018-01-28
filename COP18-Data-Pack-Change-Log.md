@@ -1,5 +1,5 @@
 ## Issues and Fixes to the Data Pack
-updated: Jan 25
+updated: Jan 28
 
 Here is a running list of issues that affect the Data Pack for SI advisors to be aware of:
 
@@ -56,7 +56,7 @@ Here is a running list of issues that affect the Data Pack for SI advisors to be
    - Issue: The modalities Pediatric and Malnutrition for HTS_TST have a different age band and disaggregate than the rest of the testing modalities, so the distribution and yield data for these modalities was inadvertently left off.
    - Affected Tab: HTS Target Calculation
    - Fix:
-     1. Download the DataPack_HTS_TST_u05_data file
+     1. Download the [DataPack_HTS_TST_u05_adj data file](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC-HQ%2Ficpi%2FShared%20Documents%2FWORKSTREAMS%2FData%20Pack%2FAdditional%20Material&FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&View=%7B94C838B2-E166-4122-B8B4-7BEB9E1BC12B%7D) from PEPFAR Sharepoint
      2. Find the SNUs for your country & their associated Pediatric and Malnutrition data (Positive and Negative)
      3. Navigate to the DATIM Indicator tab and find the columns for 
      4. Paste the data into the correct PSNU rows.
