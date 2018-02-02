@@ -1,7 +1,9 @@
 ## Issues and Fixes to the Data Pack
-updated: Jan 28
+updated: Feb 2
 
 Here is a running list of issues that affect the Data Pack for SI advisors to be aware of:
+
+### Initial Release - v2017.01.14
 
 1. Incorrect calculation for Peds LTFU [Jan 16]
     - Issue: formula references the wrong column in the LTFU calculation
@@ -72,4 +74,5 @@ Here is a running list of issues that affect the Data Pack for SI advisors to be
         * DE7 = INDEX(kp_prev_pwid_m_D_fy19,MATCH(Tsnulist,snu,0))
      3. Save the workbook.
 
-   
+### Update Version Release - v2018.02.02
+All prior changes (1-7) have been resolved with this release. Any new issues and their fixes will be documented below.
