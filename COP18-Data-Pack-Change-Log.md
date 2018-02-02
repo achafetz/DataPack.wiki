@@ -1,7 +1,7 @@
 ## Issues and Fixes to the Data Pack
 updated: Feb 2
 
-Here is a running list of issues that affect the Data Pack for SI advisors to be aware of:
+Below is a running list of issues that affect the Data Pack for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
 
 ### Initial Release - v2017.01.14
 
