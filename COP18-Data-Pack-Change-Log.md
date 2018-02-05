@@ -99,3 +99,17 @@ All prior changes (1-7) have been resolved with this release. Any new issues and
       3. Replace the formula in FA to look up the expected number circumcised to expected 15-29 yo circumcised
           * FA7 =IFERROR((**EV7**+EY7)/EN7,0)
       4. Save the workbook.
+11. OVC_SERV <18 Wrong Lookup [Feb 5]
+    - Issue: OVC_SERV <18 should be a share of the total FY19 target, not FY17
+    - Affected Tab: Target Calculation
+    - Fix:
+        1. Navigate to the OVC section of the Target Calculation tab
+        2. Change the value in the FY19 OVC_SER <18 target to be a share of the FY19 Target
+           * HC7 =IFERROR(**HB7***GX7,"")
+        3. Save workbook
+12. KP_PREV Prison Numerator Heading
+    - Issue: The KP_PREV Prisons and other closed settings numerator variable is labeled as the denominator
+    - Affected Tab: Allocation by SNUxIM
+    - Fix:
+        1. Navigate to the Allocation by SNUxIM.
+        2. Remove `(Denom)` from the heading in cells DK and HT3 
