@@ -1,5 +1,5 @@
 ## Issues and Fixes to the Data Pack
-updated: Feb 2
+updated: Feb 5
 
 Below is a running list of issues that affect the Data Pack for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
 
@@ -76,3 +76,26 @@ Below is a running list of issues that affect the Data Pack for SI advisors to b
 
 ### Update Version Release - v2018.02.02
 All prior changes (1-7) have been resolved with this release. Any new issues and their fixes will be documented below.
+
+8. Missing allocations [Feb 5]
+   - Issue: A few of variables are missing percent allocations - OVC_SERV, OVC_SERV Graduated, OVC_SERV Active, PP_PREV.
+   - Affected Tab: SNUxIM Allocation
+   - Fix:
+        1. The only fix is to download a new Data Pack or calculate on own and add to the Data Pack
+9. VMMC Headings [Feb 5]
+    - Issue: The COP year is incorrectly identified 
+    - Affected Tabs: Assumption Input, Target Calculation
+    - Fix:
+        1. Navigate to the Assumption Input tab
+        2. Replace the COP year as `COP17` in AX3 and AY3
+        3. Move over to the Target Calculation tab and replace the COP year as `COP17` in ES3 and ET3
+10. VMMC Coverage [Feb 5]
+    - Issue: The calculation to identify expected coverage is pointed to the wrong numerator.
+    - Affected Tab: Target Calculation
+    - Fix:
+      1. Navigate to the VMMC section of the Target Calculation tab
+      2. Replace the formula in EZ to look up the expected number circumcised to expected 15-29 yo circumcised
+          * EZ7 =IFERROR(**EV7**/EN7,0) 
+      3. Replace the formula in FA to look up the expected number circumcised to expected 15-29 yo circumcised
+          * FA7 =IFERROR((**EV7**+EY7)/EN7,0)
+      4. Save the workbook.
