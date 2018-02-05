@@ -107,7 +107,7 @@ All prior changes (1-7) have been resolved with this release. Any new issues and
         2. Change the value in the FY19 OVC_SER <18 target to be a share of the FY19 Target
            * HC7 =IFERROR(**HB7***GX7,"")
         3. Save workbook
-12. KP_PREV Prison Numerator Heading
+12. KP_PREV Prison Numerator Heading [Feb 5]
     - Issue: The KP_PREV Prisons and other closed settings numerator variable is labeled as the denominator
     - Affected Tab: Allocation by SNUxIM
     - Fix:
