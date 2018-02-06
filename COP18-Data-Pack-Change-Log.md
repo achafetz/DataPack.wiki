@@ -1,5 +1,6 @@
 ## Issues and Fixes to the Data Pack
-updated: Feb 5
+- updated: Feb 6
+- current version in circulation: v2018.02.06
 
 Below is a running list of issues that affect the Data Pack for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
 
@@ -113,3 +114,18 @@ All prior changes (1-7) have been resolved with this release. Any new issues and
     - Fix:
         1. Navigate to the Allocation by SNUxIM.
         2. Remove `(Denom)` from the heading in cells DK and HT3 
+
+### Update Version Release - v2018.02.06
+All prior changes (1-12) have been resolved with this release. Any new issues and their fixes will be documented below.
+
+13. FY19 Target in Key Trends Formula Error
+    - Issue: In population, the formula to look up the relevant indicator FY19 target from the Target Calculation tab was incorrect and pasted in as text.
+    - Affected Tab: Key Ind Trends
+    - Fix:
+        1. Open the Data Pack to the Key Ind Trends tab
+        2. Replace the text in the indicated cell below and copy the formula down to all the other rows in the column.
+           * X7   =IFERROR(INDEX(**pmtct_art_fy19**,MATCH(snu_trend,snu_hts,0)), "")
+           * AE7 =IFERROR(INDEX(**tb_art_fy19**,MATCH(snu_trend,snu_hts,0)), "")
+           * AL7 =IFERROR(INDEX(**tx_curr_fy19**,MATCH(snu_trend,snu_hts,0)), "")
+           * AS7 =IFERROR(INDEX(**tx_new_fy19**,MATCH(snu_trend,snu_hts,0)), "")
+           * AZ7 =IFERROR(INDEX(**vmmc_circ_fy19**,MATCH(snu_trend,snu_hts,0)), "")
