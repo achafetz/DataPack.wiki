@@ -1,6 +1,6 @@
 ## Issues and Fixes to the Data Pack
 - updated: Feb 6
-- current version in circulation: v2018.02.06
+- current version in circulation: v2018.02.05
 
 Below is a running list of issues that affect the Data Pack for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
 
@@ -115,10 +115,10 @@ All prior changes (1-7) have been resolved with this release. Any new issues and
         1. Navigate to the Allocation by SNUxIM.
         2. Remove `(Denom)` from the heading in cells DK and HT3 
 
-### Update Version Release - v2018.02.06
+### Update Version Release - v2018.02.05
 All prior changes (1-12) have been resolved with this release. Any new issues and their fixes will be documented below.
 
-13. FY19 Target in Key Trends Formula Error
+13. FY19 Target in Key Trends Formula Error [Feb 6]
     - Issue: In population, the formula to look up the relevant indicator FY19 target from the Target Calculation tab was incorrect and pasted in as text.
     - Affected Tab: Key Ind Trends
     - Fix:
