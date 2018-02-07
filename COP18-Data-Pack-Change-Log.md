@@ -74,10 +74,6 @@ Below is a running list of issues that affect the Data Pack for SI advisors to b
         * CG7 = INDEX(hts_tst_keypop_fy19,MATCH(Tsnulist,snu,0))
         * DE7 = INDEX(kp_prev_pwid_m_D_fy19,MATCH(Tsnulist,snu,0))
      3. Save the workbook.
-
-### Update Version Release - v2018.02.02
-All prior changes (1-7) have been resolved with this release. Any new issues and their fixes will be documented below.
-
 8. Missing allocations [Feb 5]
    - Issue: A few of variables are missing percent allocations - OVC_SERV, OVC_SERV Graduated, OVC_SERV Active, PP_PREV.
    - Affected Tab: SNUxIM Allocation
@@ -116,7 +112,7 @@ All prior changes (1-7) have been resolved with this release. Any new issues and
         2. Remove `(Denom)` from the heading in cells DK and HT3 
 
 ### Update Version Release - v2018.02.05
-All prior changes (1-12) have been resolved with this release. Any new issues and their fixes will be documented below.
+All prior changes (8-12) have been resolved with this release. Any new issues and their fixes will be documented below.
 
 13. FY19 Target in Key Trends Formula Error [Feb 6]
     - Issue: In population, the formula to look up the relevant indicator FY19 target from the Target Calculation tab was incorrect and pasted in as text.
