@@ -111,7 +111,7 @@ Below is a running list of issues that affect the Data Pack for SI advisors to b
         1. Navigate to the Allocation by SNUxIM.
         2. Remove `(Denom)` from the heading in cells DK and HT3 
 
-### Update Version Release - v2018.02.05
+### Updated Version Release - v2018.02.05
 All prior changes (8-12) have been resolved with this release. Any new issues and their fixes will be documented below.
 
 13. FY19 Target in Key Trends Formula Error [Feb 6]
