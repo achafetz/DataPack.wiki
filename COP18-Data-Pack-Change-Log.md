@@ -1,5 +1,5 @@
 ## Issues and Fixes to the Data Pack
-- updated: Feb 6
+- updated: Feb 7
 - current version in circulation: v2018.02.05
 
 Below is a running list of issues that affect the Data Pack for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
@@ -120,8 +120,15 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
     - Fix:
         1. Open the Data Pack to the Key Ind Trends tab
         2. Replace the text in the indicated cell below and copy the formula down to all the other rows in the column.
-           * X7   =IFERROR(INDEX(**pmtct_art_fy19**,MATCH(snu_trend,snu_hts,0)), "")
+           * X7  =IFERROR(INDEX(**pmtct_art_fy19**,MATCH(snu_trend,snu_hts,0)), "")
            * AE7 =IFERROR(INDEX(**tb_art_fy19**,MATCH(snu_trend,snu_hts,0)), "")
            * AL7 =IFERROR(INDEX(**tx_curr_fy19**,MATCH(snu_trend,snu_hts,0)), "")
            * AS7 =IFERROR(INDEX(**tx_new_fy19**,MATCH(snu_trend,snu_hts,0)), "")
            * AZ7 =IFERROR(INDEX(**vmmc_circ_fy19**,MATCH(snu_trend,snu_hts,0)), "")
+14. TB_STAT header labeling 
+    - Issue: FY17 TB_STAT Known Pos is incorrectly labeled as PMTCT_STAT in the DATIM Indicator table
+    - Affected tab: DATIM Indicator Table
+    - Fix:
+        1. Navigate to the DATIM Indicator table
+        2. In the column titled "FY17 PMTCT_STAT Known positives at entry" (cell EO3) replace PMTCT_STAT with TB_STAT so that it will now read "FY17 TB_STAT Known positives at entry"
+        3. Save the workbook
