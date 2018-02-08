@@ -125,7 +125,7 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
            * AL7 =IFERROR(INDEX(**tx_curr_fy19**,MATCH(snu_trend,snu_hts,0)), "")
            * AS7 =IFERROR(INDEX(**tx_new_fy19**,MATCH(snu_trend,snu_hts,0)), "")
            * AZ7 =IFERROR(INDEX(**vmmc_circ_fy19**,MATCH(snu_trend,snu_hts,0)), "")
-14. TB_STAT header labeling 
+14. TB_STAT header labeling [Feb 8]
     - Issue: FY17 TB_STAT Known Pos is incorrectly labeled as PMTCT_STAT in the DATIM Indicator table
     - Affected tab: DATIM Indicator Table
     - Fix:
