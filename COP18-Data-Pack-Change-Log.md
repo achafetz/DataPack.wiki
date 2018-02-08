@@ -132,3 +132,13 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
         1. Navigate to the DATIM Indicator table
         2. In the column titled "FY17 PMTCT_STAT Known positives at entry" (cell EO3) replace PMTCT_STAT with TB_STAT so that it will now read "FY17 TB_STAT Known positives at entry"
         3. Save the workbook
+15. Swapped Retention Rates
+    - Issue: The newly enrolled and 1+ yrs default assumption rates, overall and Peds are swapped.
+    - Affected tab: Assumption Input
+    - Fix:
+        1. Open up the Assumption Input tab and change the Newly Enrolled Retention Rate to 90% and the Enrolled for 1+ yrs to 95% for ART and Pediatric ART
+           * U5 = 90%
+           * V5 = 95%
+           * AK5 = 90%
+           * AL7 = 95%
+        2. Save the work book
