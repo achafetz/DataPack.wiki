@@ -1,5 +1,5 @@
 ## Issues and Fixes to the Data Pack
-- updated: Feb 8
+- updated: Feb 9
 - current version in circulation: v2018.02.05
 
 Below is a running list of issues that affect the Data Pack for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
@@ -142,3 +142,12 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
            * AK5 = 90%
            * AL7 = 95%
         2. Save the work book
+16. Prioritization in the Allocation by SNUxIM tab [Feb 9]
+    - Issue: The formula in the Allocation tab looks up the historic snu prioritization rather than what may be potentially changed during the process in the Assumption tab (where the rest of the prioritizations are linked).
+    - Affected tab: Assumption Input
+    - Fix:
+        1. Navigate to the Allocation by SNUxIM tab tab
+        2. Replace the prioritization formula with the following
+           * D7 =IFERROR(INDEX(**M_priority_snu**,MATCH(Dsnulist,**Msnulist**,0)),"NOT DEFINED")
+        3. Copy the formula down to the rest of the column
+        4. Save the workbook
