@@ -4,7 +4,7 @@
 
 Below is a running list of issues that affect the Data Pack for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
 
-### Initial Release - v2017.01.14
+### Initial Release - v2018.01.14
 
 1. Incorrect calculation for Peds LTFU [Jan 16]
     - Issue: formula references the wrong column in the LTFU calculation
