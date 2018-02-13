@@ -4,7 +4,7 @@
 
 [Change log Disagg Tools](https://github.com/achafetz/DataPack/wiki/COP18-Disagg-Tool-Change-Log)
 
-[Data Pack Codebook](https://github.com/achafetz/DataPack/blob/master/Documents/DP_Indicators.md)
+[Data Pack Codebook](https://github.com/achafetz/DataPack/tree/master/Documents)
 
 [High level overview](https://github.com/achafetz/DataPack/blob/master/Documents/2017.08.04%20Data%20Pack%20Targeting%20v2.pdf)
 
