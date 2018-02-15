@@ -1,6 +1,7 @@
 ## Issues and Fixes to the Data Pack
 - updated: Feb 15
-- current version in circulation: v2018.02.05 (for select OUs - v2018.02.13/15)
+- current version in circulation: v2018.02.05
+   * for select OUs with hiearchy changes the current version is: v2018.02.13/15
 
 Below is a running list of issues that affect the Data Pack for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
 
