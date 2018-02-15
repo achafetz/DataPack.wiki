@@ -181,3 +181,12 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
         3. Navigate to the DATIM Indicator tab and find the FY17 OVC_SERV and FY17 OVC_SERV <18 columns (column CG + CI)
         4. Paste the data into the correct PSNU rows.
         5. Save the workbook.
+20. Missing PMTCT_ART Formula [Feb 15]
+      - Issue: PMTCT_ART New IM targets are not showing up on the Allocation by SNUxIM tab as a result of a missing formula on the SNU Targets tab.
+      - Affected tab: SNU targets
+      - Fix:
+          1. Navigate to the SNU Targets tab and find the FY19 Target PMTCT_ART Number of pregnant women already on ART before pregnancy column (column U)
+          2. Add the formula below to U7:
+             * U7 =INDEX(pmtct_art_new_fy19,MATCH(Tsnulist,snu,0))
+          3. Copy the formula down to the rest of the rows in that column.
+          4. Save the workbook. 
