@@ -1,6 +1,6 @@
 ## Issues and Fixes to the Data Pack
-- updated: Feb 9
-- current version in circulation: v2018.02.05
+- updated: Feb 15
+- current version in circulation: v2018.02.05 (for select OUs - v2018.02.13/15)
 
 Below is a running list of issues that affect the Data Pack for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
 
@@ -151,3 +151,32 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
            * D7 =IFERROR(INDEX(**M_priority_snu**,MATCH(Dsnulist,**Msnulist**,0)),"NOT DEFINED")
         3. Copy the formula down to the rest of the column
         4. Save the workbook
+
+### Updated Version Release for select OUs (tied to hierarchy adjustments) - v2018.02.13/v2018.02.15
+17. OVC_SERV allocation not tied to Mechanisms [Feb 13]
+    - Issue: Due to an issue related to manually calculating the OVC_SERV total numerator, the allocations were just added to the PSNU level and not tied to any specific mechanisms. 
+    - Affected tab: Allocation by SNUxIM
+    - Fix:
+        1. Download the [DataPack_OVC_SERV_alloc_adj data file](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC-HQ%2Ficpi%2FShared%20Documents%2FWORKSTREAMS%2FData%20Pack%2FAdditional%20Material&FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&View=%7B94C838B2-E166-4122-B8B4-7BEB9E1BC12B%7D&InitialTabId=Ribbon%2ERead&VisibilityContext=WSSTabPersistence) from PEPFAR Sharepoint.
+        2. Find the SNUxIMs for your country
+        3. Navigate to the Allocation by SNUxIM tab and find the OVC_SERV allocation columns (column CL)
+        4. Use the data from the adjustment to update/inform your OVC_SERV allocation
+        5. Save the workbook.
+18. HTS_TST_POS <15 incorrectly reflecting 15+ [Feb 13]
+     - Issue: In the DATIM Indicator Table tab, the HTS_TST Positives <15 actually is actually 15+
+     - Affected tab: DATIM Indicator Table
+     - Fix:
+         1. Download the [DataPack_HTS_TST_POS_u15_adj data file](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC-HQ%2Ficpi%2FShared%20Documents%2FWORKSTREAMS%2FData%20Pack%2FAdditional%20Material&FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&View=%7B94C838B2-E166-4122-B8B4-7BEB9E1BC12B%7D&InitialTabId=Ribbon%2ERead&VisibilityContext=WSSTabPersistence) from PEPFAR Sharepoint.
+         2. Find the SNUs for your country and copy the HTS_TST <15 data 
+         3. Navigate to the DATIM Indicator tab and find the FY17 HTS_TST_POS <15 column (column K)
+         4. Paste the data into the correct PSNU rows.
+         5. Save the workbook.  
+19. Doubling up on OVC [Feb 15]
+    - Issue: The latest version of the ETL/Fact View dataset included OVC_SERV Total Numerator. Since this was manually done in the Data Pack scripts, it doubled the amount of OVC_SERV. This **does not affect** countries using the v2018.02.05 version of the Data Pack.
+    - Affected tab: DATIM Indicator Table
+    - Fix:
+        1. Download the [DataPack_OVC_SERV_adj data file](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC-HQ%2Ficpi%2FShared%20Documents%2FWORKSTREAMS%2FData%20Pack%2FAdditional%20Material&FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&View=%7B94C838B2-E166-4122-B8B4-7BEB9E1BC12B%7D&InitialTabId=Ribbon%2ERead&VisibilityContext=WSSTabPersistence) from PEPFAR Sharepoint.
+        2. Find the SNUs for your country and copy the OVC_SERV and OVC_SERV <18 data
+        3. Navigate to the DATIM Indicator tab and find the FY17 OVC_SERV and FY17 OVC_SERV <18 columns (column CG + CI)
+        4. Paste the data into the correct PSNU rows.
+        5. Save the workbook.
