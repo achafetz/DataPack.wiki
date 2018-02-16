@@ -153,7 +153,7 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
         3. Copy the formula down to the rest of the column
         4. Save the workbook
 
-### Updated Version Release for select OUs (tied to hierarchy adjustments) - v2018.02.13/v2018.02.15
+### Updated Version Release _only for select OUs (tied to hierarchy adjustments)_ - v2018.02.13/v2018.02.15
 17. OVC_SERV allocation not tied to Mechanisms [Feb 13]
     - Issue: Due to an issue related to manually calculating the OVC_SERV total numerator, the allocations were just added to the PSNU level and not tied to any specific mechanisms. 
     - Affected tab: Allocation by SNUxIM
