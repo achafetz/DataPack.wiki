@@ -1,5 +1,5 @@
 ## Issues and Fixes to the Data Pack
-- updated: Feb 15
+- updated: Feb 16
 - current version in circulation: v2018.02.05
    * for select OUs with hiearchy changes the current version is: v2018.02.13/15
 
@@ -190,3 +190,16 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
              * U7 =INDEX(pmtct_art_new_fy19,MATCH(Tsnulist,snu,0))
           3. Copy the formula down to the rest of the rows in that column.
           4. Save the workbook. 
+21. Prioritization Lookup [Feb 16]
+    - Issue: The formula that looks up prioritizations in the Allocation by SNUxIM and Key Ind Trends tabs points to the prioritization in the DATIM indicator tab rather than the Assumption Input tab.
+    - Affected tabs: Allocation by SNUxIM and KeyInd Trends
+    - Fix: 
+      1. Navigate to the Allocation by SNUxIM tab.
+      2. Change the formula in **D7** to the one listed below.
+         * D7 =IFERROR(INDEX(**M_priority_snu**,MATCH(Dsnulist,**Msnulist**,0)),"NOT DEFINED")
+      3. Copy the new formula in D7 down to all rows in that column.
+      4. Flip over to the Key Ind Trends tab.
+      5. Change the formula in **D7** to the one listed below.
+         * D7 =IFERROR(INDEX(**M_priority_snu**,MATCH(snu_trend,**Msnulist**,0)),**"NOT DEFINED"**)
+      6. Copy the new formula in D7 down to all rows in that column.
+      7. Save the workbook
