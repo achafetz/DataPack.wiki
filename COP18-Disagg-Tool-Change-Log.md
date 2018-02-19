@@ -38,5 +38,5 @@ Below is a running list of issues that affect either of the Disaggregation Tools
           * TX_NEW - AO7 =IFERROR(AM7 - AN7, 0)
           * TX_RET - AD7 =IFERROR(AB7 - AC7, 0)
           * TX_RET - AG =IFERROR(AE7 - AF7, 0)
-          * VMMC_CIRC - AA7 = =IFERROR(Y7 - Z7, 0)
+          * VMMC_CIRC - AA7 =IFERROR(Y7 - Z7, 0)
       3. Save the workbook. 
