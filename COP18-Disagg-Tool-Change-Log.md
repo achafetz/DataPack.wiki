@@ -26,4 +26,17 @@ Below is a running list of issues that affect either of the Disaggregation Tools
           * AH7 = IFERROR(AF7 - AG7, 0)
       9. Copy this formula down to all the rows in the column.
       10. Save the workbook.
-      
+2. Adding IFERROR to DP Target Calculations [Feb 19]
+    - Issue - On a few of the Disagg Tool indicator tabs, a pseudo-numerator needs to be created to calculate disagg targets off of. When there is no Total Numerator or <15 data, the 15+/18+/<15 & 30+ pseudo-numerator can result in a formula error.
+    - Affected Disagg Tool: Normal
+    - Affected Tabs: OVC_SERV, TX_CURR, TX_NEW, TX_RET, VMMC_CIRC
+    - Fix:
+      1. Open up the Disagg Tool and navigate to the OVC_SERV tab.
+      2. In the DP Target section, modify the following cells in each of the below indicator tabs to add in the IFERROR statement for OVC_SERV 18+. TX_CURR 15+, TX_NEW 15+, TX_RET_D 15+, TX_RET 15+, VMMC_CIRC <15 & 30+.
+          * OVC_SERV - CA7 =IFERROR(BY7 - BZ7, 0)
+          * TX_CURR - AF7 =IFERROR(AD7 - AE7, 0)
+          * TX_NEW - AO7 =IFERROR(AM7 - AN7, 0)
+          * TX_RET - AD7 =IFERROR(AB7 - AC7, 0)
+          * TX_RET - AG =IFERROR(AE7 - AF7, 0)
+          * VMMC_CIRC - AA7 = =IFERROR(Y7 - Z7, 0)
+      3. Save the workbook. 
