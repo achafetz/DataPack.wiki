@@ -1,5 +1,5 @@
 ## Issues and Fixes to the Data Pack
-- updated: Feb 16
+- updated: Feb 20
 - current version in circulation: v2018.02.05
    * for select OUs with hiearchy changes the current version is: v2018.02.13/15
 
@@ -203,3 +203,16 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
          * D7 =IFERROR(INDEX(**M_priority_snu**,MATCH(snu_trend,**Msnulist**,0)),**"NOT DEFINED"**)
       6. Copy the new formula in D7 down to all rows in that column.
       7. Save the workbook
+22. Change Missing from Blank to Zeos
+    - Issue: The formula in the Allocation by SNUxIM tab, the IFERROR formula replaces errors with blanks rather than zeros. This replacement has the potential to cause an issue when working with this data in the Disagg Tool.
+    - Affected tab: Allocation by SNUxIM
+    - Fix:
+        1. Navigate to the Allocation by SNUxIM tab in the Data pack
+        2. Highlight the row 7 of cells in the FY19 Target Allocation section (DP7:HX7)
+        3. Hit `Ctrl + H` to do a find and replace (alternatively you can find it through the following navigation: Home > Editing > Find & Select > Replace)
+        4. In the "Find what:" entry box enter: ""
+        5. In the "Replace with:" entry box enter: 0
+        6. Click the "Replace All" button and you should get a message that 113 replacements were made. Hit okay and close.
+        7. Highlight the row 7 of cells in the FY19 Target Allocation section (DP7:HX7)
+        8. Paste the rows down to all the other rows in the tab.
+        9. Save the workbook.
