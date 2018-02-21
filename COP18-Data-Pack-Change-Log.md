@@ -154,8 +154,8 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
         4. Save the workbook
 
 ### Updated Version Release _only for select OUs (tied to hierarchy adjustments)_ - v2018.02.13/v2018.02.15
-17. OVC_SERV allocation not tied to Mechanisms [Feb 13]
-    - Issue: Due to an issue related to manually calculating the OVC_SERV total numerator, the allocations were just added to the PSNU level and not tied to any specific mechanisms. 
+17. OVC_SERV allocation not tied to Mechanisms - only affects v2018.02.13/v2018.02.15 [Feb 13]
+    - Issue: Due to an issue related to manually calculating the OVC_SERV total numerator, the allocations were just added to the PSNU level and not tied to any specific mechanisms. This **does not affect** countries using the v2018.02.05 version of the Data Pack.
     - Affected tab: Allocation by SNUxIM
     - Fix:
         1. Download the [DataPack_OVC_SERV_alloc_adj data file](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC-HQ%2Ficpi%2FShared%20Documents%2FWORKSTREAMS%2FData%20Pack%2FAdditional%20Material&FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&View=%7B94C838B2-E166-4122-B8B4-7BEB9E1BC12B%7D&InitialTabId=Ribbon%2ERead&VisibilityContext=WSSTabPersistence) from PEPFAR Sharepoint.
@@ -172,7 +172,7 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
          3. Navigate to the DATIM Indicator tab and find the FY17 HTS_TST_POS <15 column (column K)
          4. Paste the data into the correct PSNU rows.
          5. Save the workbook.  
-19. Doubling up on OVC [Feb 15]
+19. Doubling up on OVC - only affects v2018.02.13/v2018.02.15[Feb 15]
     - Issue: The latest version of the ETL/Fact View dataset included OVC_SERV Total Numerator. Since this was manually done in the Data Pack scripts, it doubled the amount of OVC_SERV. This **does not affect** countries using the v2018.02.05 version of the Data Pack.
     - Affected tab: DATIM Indicator Table
     - Fix:
