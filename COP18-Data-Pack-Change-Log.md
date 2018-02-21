@@ -1,5 +1,5 @@
 ## Issues and Fixes to the Data Pack
-- updated: Feb 20
+- updated: Feb 21
 - current version in circulation: v2018.02.05
    * for select OUs with hiearchy changes the current version is: v2018.02.13/15
 
@@ -203,7 +203,7 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
          * D7 =IFERROR(INDEX(**M_priority_snu**,MATCH(snu_trend,**Msnulist**,0)),**"NOT DEFINED"**)
       6. Copy the new formula in D7 down to all rows in that column.
       7. Save the workbook
-22. Change Missing from Blank to Zeos
+22. Change Missing from Blank to Zeros [Feb 20]
     - Issue: The formula in the Allocation by SNUxIM tab, the IFERROR formula replaces errors with blanks rather than zeros. This replacement has the potential to cause an issue when working with this data in the Disagg Tool.
     - Affected tab: Allocation by SNUxIM
     - Fix:
@@ -216,3 +216,21 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
         7. Highlight the row 7 of cells in the FY19 Target Allocation section (DP7:HX7)
         8. Paste the rows down to all the other rows in the tab.
         9. Save the workbook.
+23. OPTIONAL: Allocation by SNUxIM target Check [Feb 21]
+    - Issue: Given the number of targets that have to be allocated down to the IM level, it is very easy to under- or miss-allocate a target to mechanisms in a PSNU. This misalignment need to be resolved, otherwise your IM targets (in the Disagg Tool, and then Site Review Tool and finally DATIM) will not match the Data Pack. This "fix" provides a quick check at the top of the Allocation by SNUxIM tab for immediate feedback on whether IM targets match PSNU targets. Note that the inclusion of Mil targets in only the Target Calculation tab will throw off the check.  
+    - Affected tab: Allocation by SNUxIM
+    - Fix:
+        1. Open the Data Pack to the Allocation by SNUxIM tab's FY19 Target Allocation section.
+        2. Add the below formula to the 2nd row of the tab. The order of the targets match between the SNU Target tab, which simply complies your targets from the Target Calculation tab, and the Allocation by SNUxIM tab, so the formula is extremly straight forward.
+            * DP2 ='SNU Targets'!F5
+        3. To see the value, you need to change the cell formatting. Hit `Ctrl + 1` to pull up the Format Cell options (alternatively, you can get there through the follwoing navigation: Home > Number > More Number Options)
+        4. In the Type box, add the following format and then close the pop up box: #,##0;;
+        5. Copy the cell across the entire row (DP2:HX2)
+        6. You can stop here or continue following to add conditional formatting to highlight cells that differ
+        7. Highlight the entire row 2 for the FY19 Target Allocation section (DP2:HX2)
+        8. Navigate to conditional formatting in the ribbon: Home > Styles > Conditional Formatting > New Rule 
+        9. Under the Select a Rule Type, pick the last option, Use a formula to determine which cells to format.
+        10. In the Format values where this formula is true box, add the formula below:
+            * =OR(DP5<(0.95*DP2), DP5>(1.05*DP2))
+        11. Click Format and then Fill, and select Orange or a bright color to highlight indicators that don't match to the PSNU level. Hit Okay and Okay.
+        12. Save the workbook.
