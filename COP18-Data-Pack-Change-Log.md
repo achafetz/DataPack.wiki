@@ -231,6 +231,6 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
         8. Navigate to conditional formatting in the ribbon: Home > Styles > Conditional Formatting > New Rule 
         9. Under the Select a Rule Type, pick the last option, Use a formula to determine which cells to format.
         10. In the Format values where this formula is true box, add the formula below:
-            * =OR(DP5<(0.95*DP2), DP5>(1.05*DP2))
+            * =OR(DP5<(0.95 * DP2), DP5>(1.05 * DP2))
         11. Click Format and then Fill, and select Orange or a bright color to highlight indicators that don't match to the PSNU level. Hit Okay and Okay.
         12. Save the workbook.
