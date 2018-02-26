@@ -234,3 +234,12 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
             * =OR(DP5<(0.95 * DP2), DP5>(1.05 * DP2))
         11. Click Format and then Fill, and select Orange or a bright color to highlight indicators that don't match to the PSNU level. Hit Okay and Okay.
         12. Save the workbook.
+24. FY19 OVC_SERV Other Service, DREAMS [Feb 26]
+    - Issue: The OVC_SERV Disaggs are created by multiplying a the percentage from your Assumption Input tab by the FY19 OVC_SERV Active target. For the Other Services disagg, the calculation in the Target Calculation tab is multiplying by the wrong percentage (Econ) to get the target.
+    - Affected tab: Target Calculation
+    - Fix:
+        1. Open the Data Pack to the Target Calculation tab and scroll over to the OVC section.
+        2. In the last column for OVC_SERV, replace the formula for OVC_SERV Other Service to multiplying the Active disagg by  Other Service percentage (rather than Econ).
+            - HO7 = IFERROR($HA7 * **HN7**,"")
+        3. Copy the formula down to the other rows in that column.
+        4. Save workbook.
