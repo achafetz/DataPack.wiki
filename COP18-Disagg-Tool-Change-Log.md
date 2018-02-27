@@ -1,5 +1,5 @@
 ## Issues and Fixes to Both Disaggregation Tools
-- updated: Feb 19
+- updated: Feb 27
 - current version in circulation: v2018.02.11
 
 Below is a running list of issues that affect either of the Disaggregation Tools for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
@@ -40,3 +40,23 @@ Below is a running list of issues that affect either of the Disaggregation Tools
           * TX_RET - AG =IFERROR(AE7 - AF7, 0)
           * VMMC_CIRC - AA7 =IFERROR(Y7 - Z7, 0)
       3. Save the workbook. 
+3. Missing target lookup formula in the HTS_SELF tab [Feb 27]
+    - Issue: The formula that looks up the target in the HTS_SELF tab is missing from the tool and needs to be added.
+    - Affected Disagg Tool: Normal
+    - Affected Tab: HTS_SELF
+    - Fix:
+        1. Open up the HTS_SELF tab of the Normal Disagg Tool and find the DP target section.
+        2. In the first row of FY19 HTS_SELF, add the following formula:
+            * BF7 =IFERROR(INDEX(targets[#Data],MATCH([@[psnu_type]]&" "&[@mechid],targets[psnu_type_mechid],0),MATCH(BF$6,targets[#Headers],0)),0)
+        3. Copy the formula down to all the other rows in the column
+        4. Save workbook
+4. HTS_SELF Disagg Target formatting [Feb 27]
+    - Issue: The formatting for all the disagg targets for HTS_SELF 
+    - Affected Disagg Tool: Normal
+    - Affected Tab: HTS_SELF
+    - Fix:
+        1. Navigate to HTS_SELF tab.
+        2. Select the whole range of data in the Disagg Targets section, from the first row down to the last between columns BG:DA.
+        3. To get to the cell formating, hit Ctrl + 1 (or Navigate through the ribbon at the top: Home > Number > More Number Formats)
+        4. Select the Custom format on the left and then in the type, change the formatting to the following: #,##0;-#,##0;;
+        5. Hit okay and save the workbook.
