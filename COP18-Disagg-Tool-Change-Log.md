@@ -51,7 +51,7 @@ Below is a running list of issues that affect either of the Disaggregation Tools
         3. Copy the formula down to all the other rows in the column
         4. Save workbook
 4. HTS_SELF Disagg Target formatting [Feb 27]
-    - Issue: The formatting for all the disagg targets for HTS_SELF 
+    - Issue: All the disagg targets for HTS_SELF are formatted as percentages rather than numbers.
     - Affected Disagg Tool: Normal
     - Affected Tab: HTS_SELF
     - Fix:
