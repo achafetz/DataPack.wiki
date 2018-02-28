@@ -1,5 +1,5 @@
 ## Issues and Fixes to Both Disaggregation Tools
-- updated: Feb 27
+- updated: Feb 28
 - current version in circulation: v2018.02.11
 
 Below is a running list of issues that affect either of the Disaggregation Tools for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
@@ -60,3 +60,42 @@ Below is a running list of issues that affect either of the Disaggregation Tools
         3. To get to the cell formating, hit Ctrl + 1 (or Navigate through the ribbon at the top: Home > Number > More Number Formats)
         4. Select the Custom format on the left and then in the type, change the formatting to the following: #,##0;-#,##0;;
         5. Hit okay and save the workbook.
+5. Incorrect named ranges referenced [Feb 28]
+    - Issue: The KP_PREV and OVC_HIVSTAT variables names listed in the Already Alloc Targets tab and as a result, the targets aren't being looked up.
+    - Affected Disagg Tool: Normal
+    - Affected tab: Already Alloc Targets
+    - Fix:
+        1. Navigate to the Already Alloc Targets Tab
+        2. Replace the variables names for KP_PREV and OVC_HIVSTAT in J6:Q6 and T6, adding a "D_" prefix and "_fy19" suffix to each
+            - J6 = **D_**kp_prev_f_pwid_**fy19
+            - K6 = **D_**kp_prev_fsw**_fy19**
+            - L6 = **D_**kp_prev_m_pwid_**fy19
+            - M6 = **D_**kp_prev_msm_notsw**_fy19**
+            - N6 = **D_**kp_prev_msm_sw**_fy19**
+            - O6 = **D_**kp_prev_prison**_fy19**
+            - P6 = **D_**kp_prev_tg_notsw**_fy19**
+            - Q6 = **D_**kp_prev_tg_sw**_fy19**
+            - T6 = **D_**ovc_hivstat**_fy19**
+       3. Save workbook.
+6. KP_MAT Male and Female [Feb 28]
+    - Issue: KP_MAT Total Numerator is determined in the Data Pack and the Disagg Tool assumes Male and Female are already allocated
+    - Affected Disagg Tool: Normal
+    - Affected tab: Already Alloc Targets
+    - Fix:
+        1. Copy the Already Alloc Targets tab, creating a new sheet.
+        2. Rename the sheet KP_MAT
+        3. Rename the column J, KP_MAT
+        4. Change the text in cell J6 to D_kp_mat_fy19
+        5. Rename column K, % Male
+        6. Change the cell format to %
+        7. Delete columns L-Q
+        8. In L7 and M8 add the following formulas and copy them down
+             - L7 =IFERROR((1-[@[D_kp_prev_tg_sw_fy20]])*[@[D_kp_mat_fy19]],0)
+             - M8 =IFERROR([@[D_kp_mat_fy19]]*[@[D_kp_prev_tg_sw_fy20]],0)
+        9. Adjust the % in the % Male column to reflect the allocation of men to women.
+        10. Go back to the original Already Alloc Targets tab and replace the formula in R & S and copy the formula down.
+             - R7 = KP_MAT!L7
+             - S7 = KP_MAT!M7
+        11. Copy columns R and S. Copy and paste as values.
+        12. Remove  the KP_MAT column
+        13. Save workbook.
