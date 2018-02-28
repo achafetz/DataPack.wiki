@@ -67,6 +67,7 @@ Below is a running list of issues that affect either of the Disaggregation Tools
     - Fix:
         1. Navigate to the Allocation by SNUxIM
         2. Replace the variables names for KP_PREV and OVC_HIVSTAT with the variables names below (that then match the Already Alloc Targets tab)
+            - EH6 = D_pmtct_eid_u2mo_fy19    *[add one space after fy19]*
             - GY6 = ovc_hivstat
             - HF6 = kp_prev_msm_sw
             - HH6 = kp_prev_msm_notsw
