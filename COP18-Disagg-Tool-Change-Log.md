@@ -61,21 +61,21 @@ Below is a running list of issues that affect either of the Disaggregation Tools
         4. Select the Custom format on the left and then in the type, change the formatting to the following: #,##0;-#,##0;;
         5. Hit okay and save the workbook.
 5. Incorrect named ranges referenced [Feb 28]
-    - Issue: The KP_PREV and OVC_HIVSTAT variables names listed in the Already Alloc Targets tab and as a result, the targets aren't being looked up.
+    - Issue: The KP_PREV and OVC_HIVSTAT variables names listed in the Already Alloc Targets different from the Allocation by SNUxIM tab and as a result, the targets aren't being looked up.
     - Affected Disagg Tool: Normal
-    - Affected tab: Already Alloc Targets
+    - Affected tab: Allocation by SNUxIM
     - Fix:
-        1. Navigate to the Already Alloc Targets Tab
-        2. Replace the variables names for KP_PREV and OVC_HIVSTAT in J6:Q6 and T6, adding a "D_" prefix and "_fy19" suffix to each
-            - J6 = **D_**kp_prev_f_pwid_**fy19
-            - K6 = **D_**kp_prev_fsw**_fy19**
-            - L6 = **D_**kp_prev_m_pwid_**fy19
-            - M6 = **D_**kp_prev_msm_notsw**_fy19**
-            - N6 = **D_**kp_prev_msm_sw**_fy19**
-            - O6 = **D_**kp_prev_prison**_fy19**
-            - P6 = **D_**kp_prev_tg_notsw**_fy19**
-            - Q6 = **D_**kp_prev_tg_sw**_fy19**
-            - T6 = **D_**ovc_hivstat**_fy19**
+        1. Navigate to the Allocation by SNUxIM
+        2. Replace the variables names for KP_PREV and OVC_HIVSTAT with the variables names below (that then match the Already Alloc Targets tab)
+            - GY6 = ovc_hivstat
+            - HF6 = kp_prev_msm_sw
+            - HH6 = kp_prev_msm_notsw
+            - HJ6 = kp_prev_tg_sw
+            - HL6 = kp_prev_tg_notsw
+            - HN6 = kp_prev_fsw
+            - HP6 = kp_prev_m_pwid
+            - HR6 = kp_prev_f_pwid
+            - HT6 = kp_prev_prison
        3. Save workbook.
 6. KP_MAT Male and Female [Feb 28]
     - Issue: KP_MAT Total Numerator is determined in the Data Pack and the Disagg Tool assumes Male and Female are already allocated
