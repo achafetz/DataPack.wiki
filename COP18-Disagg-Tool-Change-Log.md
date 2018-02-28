@@ -99,3 +99,15 @@ Below is a running list of issues that affect either of the Disaggregation Tools
         11. Copy columns R and S. Copy and paste as values.
         12. Remove  the KP_MAT column
         13. Save workbook.
+7. GEND_GBV  ViolenceServiceType sums [Feb 28]
+    - Issue: The formula at the end of the GEND_GBV tab are just summing the first row due to a missing character (@) in the formula. Additionall, Physical and/or Emotional Violence is summing up based on column headers that have "Violence" (which is both types) and should instead use "Physical"
+    - Affected Disagg Tool: Normal
+    - Affected tab: GEND_GBV
+    - Fix:
+        1. Navigate to the end of the GEND_GBV tab
+        2. Replace the "Violence" with "Physical" in the formula and add an "@"
+            - CH7 =  =SUMIF($AW$4:$CF$4,"\*Physical\*",gend_gbv_T[**@**[gend_gbv_u10_f_pev]:[gend_gbv_o50_m_sv]])
+        3. Add an "@" to the formula in Sexual Violence (Post-Rape Care)
+            - CI7 =SUMIF($AW$4:$CF$4,"\*Care\*",gend_gbv_T[**@**[gend_gbv_u10_f_pev]:[gend_gbv_o50_m_sv]])
+        3. Copy down both rows to the other rows in the columns.
+        4. Save the workbook.
