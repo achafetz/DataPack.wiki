@@ -87,12 +87,12 @@ Below is a running list of issues that affect either of the Disaggregation Tools
         2. Rename the sheet KP_MAT
         3. Rename the column J, KP_MAT
         4. Change the text in cell J6 to D_kp_mat_fy19
-        5. Rename column K, % Male and change the text in cell K6 to kp_prev_m_pct
+        5. Rename column K, % Male and change the text in cell K6 to kp_mat_m_pct
         6. Change the cell format to %
         7. Delete columns L-Q
         8. In L7 and M8 add the following formulas and copy them down
-             - L7 =IFERROR((1-[@[kp_prev_m_pct]])*[@[D_kp_mat_fy19]],0)
-             - M8 =IFERROR([@[kp_prev_m_pct]]*[@[D_kp_mat_fy19]],0)
+             - L7 =IFERROR((1-[@[kp_mat_m_pct]])*[@[D_kp_mat_fy19]],0)
+             - M8 =IFERROR([@[kp_mat_m_pct]]*[@[D_kp_mat_fy19]],0)
         9. Adjust the % in the % Male column to reflect the allocation of men to women.
         10. Go back to the original Already Alloc Targets tab and replace the formula in R & S and copy the formula down.
              - R7 = KP_MAT!L7
