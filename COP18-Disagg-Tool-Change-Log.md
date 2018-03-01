@@ -101,7 +101,7 @@ Below is a running list of issues that affect either of the Disaggregation Tools
         12. Remove  the KP_MAT column
         13. Save workbook.
 7. GEND_GBV  ViolenceServiceType sums [Feb 28]
-    - Issue: The formula at the end of the GEND_GBV tab are just summing the first row due to a missing character (@) in the formula. Additionall, Physical and/or Emotional Violence is summing up based on column headers that have "Violence" (which is both types) and should instead use "Physical"
+    - Issue: The formula at the end of the GEND_GBV tab are just summing the first row due to a missing character (@) in the formula. Additionally, Physical and/or Emotional Violence is summing up based on column headers that have "Violence" (which is both types) and should instead use "Physical"
     - Affected Disagg Tool: Normal
     - Affected tab: GEND_GBV
     - Fix:
@@ -110,5 +110,18 @@ Below is a running list of issues that affect either of the Disaggregation Tools
             - CH7 =  =SUMIF($AW$4:$CF$4,"\*Physical\*",gend_gbv_T[**@**[gend_gbv_u10_f_pev]:[gend_gbv_o50_m_sv]])
         3. Add an "@" to the formula in Sexual Violence (Post-Rape Care)
             - CI7 =SUMIF($AW$4:$CF$4,"\*Care\*",gend_gbv_T[**@**[gend_gbv_u10_f_pev]:[gend_gbv_o50_m_sv]])
-        3. Copy down both rows to the other rows in the columns.
-        4. Save the workbook.
+        4. Copy down both rows to the other rows in the columns.
+        5. Save the workbook.
+8. TX_RET age groups [Mar 1]
+    - Issue: The formulas in columns AP and AQ refer to under 15 instead of over 15
+    - Affected Disagg Tool: Normal
+    - Affected tab: TX_RET
+    - Fix:
+        1. Navigate to column AP of the TX_RET tab
+        2. Replace the "u15" with "o15" in two places in the formula
+            - AP7 =  =tx_ret_T[[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_f_pos]
+        3. Repeat for column AQ
+            - AQ7 =  =tx_ret_T[[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_m_pos]
+        4. Copy down that row to the other rows in the columns.
+        5. Save the workbook.
+
