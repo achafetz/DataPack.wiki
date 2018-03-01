@@ -119,9 +119,9 @@ Below is a running list of issues that affect either of the Disaggregation Tools
     - Fix:
         1. Navigate to column AP of the TX_RET tab
         2. Replace the "u15" with "o15" in two places in the formula
-            - AP7 =  =tx_ret_T[[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_f_pos]
+            - AP7 =  =tx_ret_T[@[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_f_pos]
         3. Repeat for column AQ
-            - AQ7 =  =tx_ret_T[[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_m_pos]
+            - AQ7 =  =tx_ret_T[@[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_m_pos]
         4. Copy down that row to the other rows in the columns.
         5. Save the workbook.
 
