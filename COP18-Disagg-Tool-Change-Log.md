@@ -159,6 +159,6 @@ Below is a running list of issues that affect either of the Disaggregation Tools
     - Fix:
         1. Open up the TX_RET tab of the Normal Disagg Tool and find the PregnantOrBreastfeeding group set in the Disagg target section.
         2. In row 7 of both targets, change the cell formula to match the one below:
-            * AS7 =tx_ret_T[[D_tx_ret_fy19]:[D_tx_ret_fy19]]*[A_tx_ret_preg_pos]
+            * AS7 =tx_ret_T[@[D_tx_ret_fy19]:[D_tx_ret_fy19]]*[A_tx_ret_preg_pos]
         3. Copy the formula down to all the other rows in the column
         4. Save workbook.
