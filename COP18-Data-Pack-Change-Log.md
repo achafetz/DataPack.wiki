@@ -1,5 +1,5 @@
 ## Issues and Fixes to the Data Pack
-- updated: Feb 26
+- updated: March 6
 - current version in circulation: v2018.02.05
    * for select OUs with hiearchy changes the current version is: v2018.02.13/15
 
@@ -243,3 +243,12 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
             - HO7 = IFERROR($HA7 * **HN7**,"")
         3. Copy the formula down to the other rows in that column.
         4. Save workbook.
+25.Peds Net New was not including PEPFAR coverage [March 6]
+    - Issue: The formula to calculate Peds NET_NEW was missing PEPFAR's coverage (mimicking the calculation for total NET_NEW)
+    - Affected Tab: Target Calculation
+    - Fix:
+        1. Open the Target Calculation tab to the Pediatric ART section
+        2. Change the calculation in the NET_NEW tab to include PEPFAR's coverage
+            * CV7 =IFERROR(MAX(0,CU7*(K7*CT7-MAX(R7,CL7))),0)
+        3. Copy the formula down to all the other rows in the column
+        4. Save workbook
