@@ -1,5 +1,5 @@
 ## Issues and Fixes to Both Disaggregation Tools
-- updated: March 1
+- updated: March 6
 - current version in circulation: v2018.02.11
 
 Below is a running list of issues that affect either of the Disaggregation Tools for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
@@ -124,4 +124,41 @@ Below is a running list of issues that affect either of the Disaggregation Tools
             - AQ7 =  =tx_ret_T[@[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_m_pos]
         4. Copy down that row to the other rows in the columns.
         5. Save the workbook.
-
+9. SUM formulas aggregating first table row rather than current row [March 6]
+    - Issue: A few SUM formulas are missing the `@` sign and aggregating first table row rather than current row.
+    - Affected Disagg Tool: Normal
+    - Affected Tab: HTS_SELF, PVLS
+    - Fix:
+        1. Open up the HTS_SELF tab of the Normal Disagg Tool and find the  HIVSelfTest groupset in the Disagg target section.
+        2. In row 7 of both targets, change the cell formulas to match the ones below:
+            * CM7 =SUMIF($BG$4:$CL$5,"*Directly*",hts_self_T[@[hts_self_1014_f_direct]:[hts_self_o50_m_unasst]])
+            * CN7 =SUMIF($BG$4:$CL$4,"*Unassisted*",hts_self_T[@[hts_self_1014_f_direct]:[hts_self_o50_m_unasst]])
+        3. Copy the formula down to all the other rows in each column
+        4. Switch over to the TX_PVLS tab and repeat this process for the targets in the DENOMINATOR - RoutineTargeted/HIVStatus section.
+            * AN7 =SUMIF($AB$4:$AM$4,"*Routine",tx_pvls_T[@[tx_pvls_D_u15_f_rtn]:[tx_pvls_D_o15_m_undoctest]])
+            * AO7 =SUMIF($AB$4:$AM$4,"*Targeted",tx_pvls_T[@[tx_pvls_D_u15_f_rtn]:[tx_pvls_D_o15_m_undoctest]])
+            * AP7 =SUMIF($AB$4:$AM$4,"*Undocumented*",tx_pvls_T[@[tx_pvls_D_u15_f_rtn]:[tx_pvls_D_o15_m_undoctest]])
+        5. Copy the formula down to all the other rows in each column
+        6. Save workbook
+10. HTS_SELF Unassisted [March 6]
+    - Issue: The HTS_SELF HIVSelfTestUser group set should have a denominator of Unassisted rather than the total numerator.
+    - Affected Disagg Tool: Normal
+    - Affected Tab: HTS_SELF
+    - Fix:
+        1. Open up the HTS_SELF tab of the Normal Disagg Tool and find the HIVSelfTestUser group set in the Disagg target section.
+        2. In row 7 of both targets, change the cell formulas to match the ones below:
+            * CO7 =hts_self_T[@[hts_self_unasst]:[hts_self_unasst]]*[A_hts_self_unasst_oth]
+            * CP7 =hts_self_T[@[hts_self_unasst]:[hts_self_unasst]]*[A_hts_self_unasst_self]
+            * CQ7 =hts_self_T[@[hts_self_unasst]:[hts_self_unasst]]*[A_hts_self_unasst_partner]
+        3. Copy the formula down to all the other rows in each column
+        4. Save workbook.
+11. Missing formula for TX_RET PregnantOrBreastfeeding [March 6]
+            - Issue: TX_RET PregnantOrBreastfeeding disagg is missing a formula in the very last column of the table.
+            - Affected Disagg Tool: Normal
+            - Affected Tab: TX_RET
+            - Fix:
+                1. Open up the TX_RET tab of the Normal Disagg Tool and find the PregnantOrBreastfeeding group set in the Disagg target section.
+                2. In row 7 of both targets, change the cell formula to match the one below:
+                    * AS7 =tx_ret_T[[D_tx_ret_fy19]:[D_tx_ret_fy19]]*[A_tx_ret_preg_pos]
+                3. Copy the formula down to all the other rows in the column
+                4. Save workbook.
