@@ -243,7 +243,7 @@ All prior changes (8-12) have been resolved with this release. Any new issues an
             - HO7 = IFERROR($HA7 * **HN7**,"")
         3. Copy the formula down to the other rows in that column.
         4. Save workbook.
-25.Peds Net New was not including PEPFAR coverage [March 6]
+25. Peds Net New was not including PEPFAR coverage [March 6]
     - Issue: The formula to calculate Peds NET_NEW was missing PEPFAR's coverage (mimicking the calculation for total NET_NEW)
     - Affected Tab: Target Calculation
     - Fix:
