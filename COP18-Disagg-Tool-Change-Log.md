@@ -131,13 +131,13 @@ Below is a running list of issues that affect either of the Disaggregation Tools
     - Fix:
         1. Open up the HTS_SELF tab of the Normal Disagg Tool and find the  HIVSelfTest groupset in the Disagg target section.
         2. In row 7 of both targets, change the cell formulas to match the ones below:
-            * CM7 =SUMIF($BG$4:$CL$5,"*Directly*",hts_self_T[@[hts_self_1014_f_direct]:[hts_self_o50_m_unasst]])
-            * CN7 =SUMIF($BG$4:$CL$4,"*Unassisted*",hts_self_T[@[hts_self_1014_f_direct]:[hts_self_o50_m_unasst]])
+            * CM7 =SUMIF($BG$4:$CL$5,"\*Directly*",hts_self_T[@[hts_self_1014_f_direct]:[hts_self_o50_m_unasst]])
+            * CN7 =SUMIF($BG$4:$CL$4,"\*Unassisted*",hts_self_T[@[hts_self_1014_f_direct]:[hts_self_o50_m_unasst]])
         3. Copy the formula down to all the other rows in each column
         4. Switch over to the TX_PVLS tab and repeat this process for the targets in the DENOMINATOR - RoutineTargeted/HIVStatus section.
             * AN7 =SUMIF($AB$4:$AM$4,"*Routine",tx_pvls_T[@[tx_pvls_D_u15_f_rtn]:[tx_pvls_D_o15_m_undoctest]])
             * AO7 =SUMIF($AB$4:$AM$4,"*Targeted",tx_pvls_T[@[tx_pvls_D_u15_f_rtn]:[tx_pvls_D_o15_m_undoctest]])
-            * AP7 =SUMIF($AB$4:$AM$4,"*Undocumented*",tx_pvls_T[@[tx_pvls_D_u15_f_rtn]:[tx_pvls_D_o15_m_undoctest]])
+            * AP7 =SUMIF($AB$4:$AM$4,"\*Undocumented*",tx_pvls_T[@[tx_pvls_D_u15_f_rtn]:[tx_pvls_D_o15_m_undoctest]])
         5. Copy the formula down to all the other rows in each column
         6. Save workbook
 10. HTS_SELF Unassisted [March 6]
