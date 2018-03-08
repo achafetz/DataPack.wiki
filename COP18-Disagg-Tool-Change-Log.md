@@ -1,5 +1,5 @@
 ## Issues and Fixes to Both Disaggregation Tools
-- updated: March 6
+- updated: March 8
 - current version in circulation: v2018.02.11
 
 Below is a running list of issues that affect either of the Disaggregation Tools for SI advisors to be aware of. To note any additional issues please alert SGAC_SI [at] state.gov
@@ -161,4 +161,16 @@ Below is a running list of issues that affect either of the Disaggregation Tools
         2. In row 7 of both targets, change the cell formula to match the one below:
             * AS7 =tx_ret_T[@[D_tx_ret_fy19]:[D_tx_ret_fy19]]*[A_tx_ret_preg_pos]
         3. Copy the formula down to all the other rows in the column
+        4. Save workbook.
+12. Relative reference error with PP_PREV conditional formatting [March 8]
+    - Issue: Percentages are remaining hidden on the PP_PREV tab as a result of missing a "$" in the conditional formatting formula, locking the reference to the target column.
+    - Affected Disagg Tool: Normal
+    - Affected Tab: PP_PREV
+    - Fix:
+        1. Navigate to the PP_PREV tab of the disagg tool and select any cell in the table.
+        2. In the ribbon, find the Conditional formatting (Home > Styles > Conditional Formatting) and select Manage Rules
+        3. From the buttons at the top of the pop-up, select Edit Rule.
+        4. Replace the formula in the text box with the one below, adding a "$" before "AA"
+            * $AA7=0 
+        3. Hit OK, Apply, and OK again.
         4. Save workbook.
