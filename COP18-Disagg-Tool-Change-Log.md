@@ -66,7 +66,7 @@ Below is a running list of issues that affect either of the Disaggregation Tools
     - Affected tab: Allocation by SNUxIM
     - Fix:
         1. Navigate to the Allocation by SNUxIM
-        2. Replace the variables names for KP_PREV and OVC_HIVSTAT with the variables names below (that then match the Already Alloc Targets tab)
+        2. Replace the variables names for KP_PREV and OVC_HIVSTAT with the variables names below. 
             - EH6 = D_pmtct_eid_u2mo_fy19       [\**add one space after fy19\**]
             - GY6 = ovc_hivstat
             - HF6 = kp_prev_msm_sw
@@ -77,7 +77,18 @@ Below is a running list of issues that affect either of the Disaggregation Tools
             - HP6 = kp_prev_m_pwid
             - HR6 = kp_prev_f_pwid
             - HT6 = kp_prev_prison
-       3. Save workbook.
+       3. These changes should now match the Already Alloc Targets tab **if** variable names on Already Alloc Targets tab were not adjusted from their original version. Variable names in the Already Alloc Targets tab will need to match the ones below if they do not currently.
+            - J6 = kp_prev_f_pwid
+            - K6 = kp_prev_fsw
+            - L6 = kp_prev_m_pwid
+            - M6 = kp_prev_msm_notsw
+            - N6 = kp_prev_msm_sw
+            - O6 = kp_prev_prison
+            - P6 = kp_prev_tg_notsw
+            - Q6 = kp_prev_tg_sw
+            - T6 = ovc_hivstat
+            - W6 = D_pmtct_eid_u2mo_fy19       [\**add one space after fy19\**]
+       4. Save workbook.
 6. KP_MAT Male and Female [Feb 28]
     - Issue: KP_MAT Total Numerator is determined in the Data Pack and the Disagg Tool assumes Male and Female are already allocated
     - Affected Disagg Tool: Normal
