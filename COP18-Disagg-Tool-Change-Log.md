@@ -61,12 +61,12 @@ Below is a running list of issues that affect either of the Disaggregation Tools
         4. Select the Custom format on the left and then in the type, change the formatting to the following: #,##0;-#,##0;;
         5. Hit okay and save the workbook.
 5. Incorrect named ranges referenced [Feb 28]
-    - Issue: The KP_PREV and OVC_HIVSTAT variables names listed in the Already Alloc Targets different from the Allocation by SNUxIM tab and as a result, the targets aren't being looked up.
+    - Issue: The PMTCT_EID <2, KP_PREV and OVC_HIVSTAT variables names listed in the Already Alloc Targets different from the Allocation by SNUxIM tab and as a result, the targets aren't being looked up.
     - Affected Disagg Tool: Normal
     - Affected tab: Allocation by SNUxIM
     - Fix:
         1. Navigate to the Allocation by SNUxIM
-        2. Replace the variables names for KP_PREV and OVC_HIVSTAT with the variables names below. 
+        2. Replace the variables names for PMTCT_EID <2, KP_PREV and OVC_HIVSTAT with the variables names below. 
             - EH6 = D_pmtct_eid_u2mo_fy19       [\**add one space after fy19\**]
             - GY6 = ovc_hivstat
             - HF6 = kp_prev_msm_sw
