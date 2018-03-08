@@ -107,7 +107,7 @@ Below is a running list of issues that affect either of the Disaggregation Tools
     - Fix:
         1. Navigate to the end of the GEND_GBV tab
         2. Replace the "Violence" with "Physical" in the formula and add an "@"
-            - CH7 =  =SUMIF($AW$4:$CF$4,"\*Physical\*",gend_gbv_T[**@**[gend_gbv_u10_f_pev]:[gend_gbv_o50_m_sv]])
+            - CH7 =SUMIF($AW$4:$CF$4,"\*Physical\*",gend_gbv_T[**@**[gend_gbv_u10_f_pev]:[gend_gbv_o50_m_sv]])
         3. Add an "@" to the formula in Sexual Violence (Post-Rape Care)
             - CI7 =SUMIF($AW$4:$CF$4,"\*Care\*",gend_gbv_T[**@**[gend_gbv_u10_f_pev]:[gend_gbv_o50_m_sv]])
         4. Copy down both rows to the other rows in the columns.
@@ -119,9 +119,9 @@ Below is a running list of issues that affect either of the Disaggregation Tools
     - Fix:
         1. Navigate to column AP of the TX_RET tab
         2. Replace the "u15" with "o15" in two places in the formula
-            - AP7 =  =tx_ret_T[@[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_f_pos]
+            - AP7 =tx_ret_T[@[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_f_pos]
         3. Repeat for column AQ
-            - AQ7 =  =tx_ret_T[@[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_m_pos]
+            - AQ7 =tx_ret_T[@[D_tx_ret_o15_fy19]:[D_tx_ret_o15_fy19]]*[A_tx_ret_o15_m_pos]
         4. Copy down that row to the other rows in the columns.
         5. Save the workbook.
 9. SUM formulas aggregating first table row rather than current row [March 6]
@@ -171,6 +171,6 @@ Below is a running list of issues that affect either of the Disaggregation Tools
         2. In the ribbon, find the Conditional formatting (Home > Styles > Conditional Formatting) and select Manage Rules
         3. From the buttons at the top of the pop-up, select Edit Rule.
         4. Replace the formula in the text box with the one below, adding a "$" before "AA"
-            * $AA7=0 
+            * =$AA7=0 
         3. Hit OK, Apply, and OK again.
         4. Save workbook.
